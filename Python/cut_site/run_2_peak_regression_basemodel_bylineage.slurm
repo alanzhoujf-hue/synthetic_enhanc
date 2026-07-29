@@ -1,13 +1,13 @@
 #!/bin/bash
 #SBATCH --job-name=crested_cutsite_base_model
 #SBATCH --partition=shared-gpu
-#SBATCH --gres=gpu:2
+#SBATCH --gres=gpu:4
 #SBATCH --constraint=nvidia_a100-pcie-40gb
-#SBATCH --cpus-per-task=4
+#SBATCH --cpus-per-task=10
 #SBATCH --mem=64G
 #SBATCH --time=12:00:00
-#SBATCH --output=/home/users/z/zhouji/synthetic_enhancer/logs/crested_cutsite_%j.out
-#SBATCH --error=/home/users/z/zhouji/synthetic_enhancer/logs/crested_cutsite_%j.err
+#SBATCH --output=/home/users/z/zhouji/synthetic_enhancer/logs/crested_cutsite_base_model_epoch_60%j.out
+#SBATCH --error=/home/users/z/zhouji/synthetic_enhancer/logs/crested_cutsite_base_model_epoch_60%j.err
 
 mkdir -p /home/users/z/zhouji/synthetic_enhancer/logs
 

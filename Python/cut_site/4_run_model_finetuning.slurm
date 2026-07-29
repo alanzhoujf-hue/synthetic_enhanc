@@ -2,10 +2,10 @@
 #SBATCH --job-name=run_model_finetuning
 #SBATCH --partition=shared-gpu
 #SBATCH --gres=gpu:2
-#SBATCH --constraint=nvidia_geforce_rtx_3080
+#SBATCH --constraint=nvidia_a100_80gb_pcie
 #SBATCH --output=/home/users/z/zhouji/synthetic_enhancer/logs/run_model_finetuning%j.out
 #SBATCH --error=/home/users/z/zhouji/synthetic_enhancer/logs/run_model_finetuning%j.err
-#SBATCH --time=8:00:00
+#SBATCH --time=4:00:00
 #SBATCH --cpus-per-task=5
 #SBATCH --mem=32G
 
