@@ -1,8 +1,8 @@
 #!/bin/bash
-#SBATCH --job-name=run_lineage_cutsite_bw_mergedid
+#SBATCH --job-name=run_lineage_cutsite_bw_mergedid_nonneuronal
 #SBATCH --partition=shared-cpu
-#SBATCH --output=/home/users/z/zhouji/mouse_multiome/P1_multiome/annotated_mergedid/logs/run_lineage_cutsite_mergedid%j.out
-#SBATCH --error=/home/users/z/zhouji/mouse_multiome/P1_multiome/annotated_mergedid/logs/run_lineage_cutsite_mergedid%j.err
+#SBATCH --output=/home/users/z/zhouji/mouse_multiome/P1_multiome/annotated_mergedid/logs/run_lineage_cutsite_mergedid_nonneuronal%j.out
+#SBATCH --error=/home/users/z/zhouji/mouse_multiome/P1_multiome/annotated_mergedid/logs/run_lineage_cutsite_mergedid_nonneuronal%j.err
 #SBATCH --time=8:00:00
 #SBATCH --cpus-per-task=10
 #SBATCH --mem=64G
@@ -26,4 +26,4 @@ echo "Python: $(which python)"
 echo "CPUs allocated: ${SLURM_CPUS_PER_TASK}"
 
 # Run your script
-python 0_1_lineage_cutsite_bw_mergedid.py
+python 0_1_lineage_cutsite_bw_mergedid_nonneuronal.py

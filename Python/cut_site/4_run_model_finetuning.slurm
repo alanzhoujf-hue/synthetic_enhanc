@@ -1,13 +1,13 @@
 #!/bin/bash
-#SBATCH --job-name=run_model_finetuning
+#SBATCH --job-name=run_model_finetune_mergedid_nonneuronal_epochs_v1_lr1e5
 #SBATCH --partition=shared-gpu
-#SBATCH --gres=gpu:2
-#SBATCH --constraint=nvidia_a100_80gb_pcie
-#SBATCH --output=/home/users/z/zhouji/synthetic_enhancer/logs/run_model_finetuning%j.out
-#SBATCH --error=/home/users/z/zhouji/synthetic_enhancer/logs/run_model_finetuning%j.err
-#SBATCH --time=4:00:00
-#SBATCH --cpus-per-task=5
-#SBATCH --mem=32G
+#SBATCH --gres=gpu:1
+#SBATCH --constraint=nvidia_a100-pcie-40gb
+#SBATCH --output=/home/users/z/zhouji/synthetic_enhancer/logs/run_model_finetune_mergedid_nonneuronal_epochs_v1_lr1e5%j.out
+#SBATCH --error=/home/users/z/zhouji/synthetic_enhancer/logs/run_model_finetune_mergedid_nonneuronal_epochs_v1_lr1e5%j.err
+#SBATCH --time=08:00:00
+#SBATCH --cpus-per-task=10
+#SBATCH --mem=64G
 
 # Create logs dir if missing
 mkdir -p /home/users/z/zhouji/synthetic_enhancer/logs
@@ -39,4 +39,4 @@ echo "CPUs allocated: ${SLURM_CPUS_PER_TASK:-NA}"
 nvidia-smi
 
 # Run your script
-$TFPY -s model_finetuning_4.py
+$TFPY -s 4_model_finetuning_mergedid_nonneuronal.py

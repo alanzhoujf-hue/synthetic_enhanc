@@ -25,7 +25,8 @@ fragments_path = base_dir / "atac_fragments.tsv.gz"
 chromsizes_path = base_dir / "mm39.chrom.sizes"
 genome_fasta = base_dir / "cistarget_database/mm39.fa"
 
-original_consensus_regions = base_dir / "out/consensus_peak_calling/consensus_regions.bed"
+original_consensus_regions = base_dir / "out/consensus_peak_calling_lineage_cutsite_mergedid/consensus_regions.bed"
+
 lineage_out_dir = base_dir / "out/consensus_peak_calling_lineage_cutsite_mergedid"
 
 lineage_out_dir.mkdir(parents=True, exist_ok=True)
@@ -53,7 +54,7 @@ merge_map = {
     "Progenitor_Olig2+": "OPC_Progenitor",
 
     "SCPN": "SCPN",
-    "CPN_2&3": "CPN_2&3",              
+    "CPN_2&3": "CPN_2_3",              
     "CThPN": "CThPN",
     
 }
